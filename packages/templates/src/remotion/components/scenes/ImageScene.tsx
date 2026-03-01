@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Img } from "remotion";
-import type { ImageScene as ImageSceneType } from "@my-video/core";
+import type { ImageScene as ImageSceneType } from "@khayal/core";
 import { useTheme } from "../../lib/theme";
 import { AnimatedElement } from "../AnimatedElement";
 import { Background } from "../Background";

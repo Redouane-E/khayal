@@ -1,6 +1,6 @@
 "use client";
 
-import type { VideoProject } from "@my-video/core";
+import type { VideoProject } from "@khayal/core";
 import {
   Dialog,
   DialogContent,

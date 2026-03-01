@@ -1,9 +1,17 @@
 {
-  "name": "my-video",
+  "name": "khayal",
   "version": "0.1.0",
+  "description": "CLI tool to generate AI-powered motion graphics videos from text prompts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Redouane-E/khayal.git",
+    "directory": "packages/cli"
+  },
+  "keywords": ["video", "cli", "ai", "motion-graphics", "remotion", "generator"],
   "type": "module",
   "bin": {
-    "my-video": "./dist/index.js"
+    "khayal": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc",
@@ -12,8 +20,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@my-video/core": "workspace:*",
-    "@my-video/templates": "workspace:*",
+    "@khayal/core": "workspace:*",
+    "@khayal/templates": "workspace:*",
     "commander": "^13",
     "ora": "^8",
     "chalk": "^5",

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useCallback, useEffect, useRef } from "react";
-import type { VideoProject } from "@my-video/core";
+import type { VideoProject } from "@khayal/core";
 import type { RenderStatusResponse, ErrorResponse } from "@/types/api";
 
 export type RenderPhase = "idle" | "starting" | "bundling" | "rendering" | "complete" | "error";

@@ -1,0 +1,245 @@
+{
+  "version": "1.0",
+  "title": "5 TypeScript Tips You Need to Know",
+  "description": "Quick social media clip with five practical TypeScript tips for developers",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "theme": {
+    "preset": "dark",
+    "primaryColor": "#3178c6",
+    "fontFamily": "Inter"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "durationMs": 2500,
+      "transition": {
+        "type": "fade",
+        "durationMs": 300
+      },
+      "animation": {
+        "entrance": "scale-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 150
+      },
+      "type": "title",
+      "title": "5 TypeScript Tips",
+      "subtitle": "You Need to Know 🔥"
+    },
+    {
+      "id": "tip-1-intro",
+      "durationMs": 2000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "slide-up",
+        "easing": "ease-out",
+        "staggerMs": 100
+      },
+      "type": "title",
+      "title": "Tip #1",
+      "subtitle": "Use 'satisfies' keyword"
+    },
+    {
+      "id": "tip-1-code",
+      "durationMs": 4500,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 300
+      },
+      "animation": {
+        "entrance": "fade-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 50
+      },
+      "type": "code",
+      "code": "// Better type safety with satisfies\nconst config = {\n  port: 3000,\n  host: 'localhost',\n  ssl: true\n} satisfies ServerConfig;\n\n// Now you get autocomplete AND type checking!",
+      "language": "typescript",
+      "showLineNumbers": false
+    },
+    {
+      "id": "tip-2-intro",
+      "durationMs": 2000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "slide-up",
+        "easing": "ease-out",
+        "staggerMs": 100
+      },
+      "type": "title",
+      "title": "Tip #2",
+      "subtitle": "Const assertions for literals"
+    },
+    {
+      "id": "tip-2-code",
+      "durationMs": 4500,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 300
+      },
+      "animation": {
+        "entrance": "fade-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 50
+      },
+      "type": "code",
+      "code": "// Without const assertion\nconst roles = ['admin', 'user']; // string[]\n\n// With const assertion\nconst ROLES = ['admin', 'user'] as const;\ntype Role = (typeof ROLES)[number];\n// Role = 'admin' | 'user' ✨",
+      "language": "typescript",
+      "highlightLines": [
+        5,
+        6,
+        7
+      ],
+      "showLineNumbers": false
+    },
+    {
+      "id": "tip-3-intro",
+      "durationMs": 2000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "slide-up",
+        "easing": "ease-out",
+        "staggerMs": 100
+      },
+      "type": "title",
+      "title": "Tip #3",
+      "subtitle": "Discriminated unions"
+    },
+    {
+      "id": "tip-3-code",
+      "durationMs": 4500,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 300
+      },
+      "animation": {
+        "entrance": "fade-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 50
+      },
+      "type": "code",
+      "code": "type ApiResult<T> =\n  | { success: true; data: T }\n  | { success: false; error: string };\n\nfunction handle(result: ApiResult<User>) {\n  if (result.success) {\n    // TS knows result.data is User!\n    console.log(result.data.name);\n  }\n}",
+      "language": "typescript",
+      "highlightLines": [
+        6,
+        7,
+        8
+      ],
+      "showLineNumbers": false
+    },
+    {
+      "id": "tip-4-intro",
+      "durationMs": 2000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "slide-up",
+        "easing": "ease-out",
+        "staggerMs": 100
+      },
+      "type": "title",
+      "title": "Tip #4",
+      "subtitle": "Template literal types"
+    },
+    {
+      "id": "tip-4-code",
+      "durationMs": 4500,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 300
+      },
+      "animation": {
+        "entrance": "fade-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 50
+      },
+      "type": "code",
+      "code": "type EventName = 'click' | 'hover' | 'focus';\ntype Handler = `on${Capitalize<EventName>}`;\n// Handler = 'onClick' | 'onHover' | 'onFocus'\n\ntype CSSUnit = 'px' | 'em' | 'rem';\ntype Size = `${number}${CSSUnit}`;\n// Size = '16px' | '1.2em' | etc.",
+      "language": "typescript",
+      "highlightLines": [
+        2,
+        6
+      ],
+      "showLineNumbers": false
+    },
+    {
+      "id": "tip-5-intro",
+      "durationMs": 2000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "slide-up",
+        "easing": "ease-out",
+        "staggerMs": 100
+      },
+      "type": "title",
+      "title": "Tip #5",
+      "subtitle": "Utility types are magic"
+    },
+    {
+      "id": "tip-5-code",
+      "durationMs": 4500,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 300
+      },
+      "animation": {
+        "entrance": "fade-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 50
+      },
+      "type": "code",
+      "code": "interface User {\n  id: string;\n  name: string;\n  email: string;\n}\n\n// Create variations easily\ntype CreateUser = Omit<User, 'id'>;\ntype UserEmail = Pick<User, 'email'>;\ntype PartialUser = Partial<User>;",
+      "language": "typescript",
+      "highlightLines": [
+        8,
+        9,
+        10
+      ],
+      "showLineNumbers": false
+    },
+    {
+      "id": "cta",
+      "durationMs": 3000,
+      "transition": {
+        "type": "fade",
+        "durationMs": 500
+      },
+      "animation": {
+        "entrance": "scale-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 200
+      },
+      "type": "title",
+      "title": "Follow for More Tips! 🚀",
+      "subtitle": "Like & Share if this helped"
+    }
+  ]
+}

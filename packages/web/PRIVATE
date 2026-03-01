@@ -1,0 +1,11 @@
+This package (@khayal/web) is CLOSED-SOURCE and NOT covered by the MIT license.
+
+It is included in the monorepo during development for convenience, but it will
+move to a separate private repository before or at public release.
+
+If you are contributing to khayal, please focus on the open-source packages:
+  - packages/core/       (MIT)
+  - packages/templates/  (MIT)
+  - packages/cli/        (MIT)
+
+Do not submit pull requests modifying packages/web/ to the public repository.

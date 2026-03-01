@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
-import type { Transition } from "@my-video/core";
+import type { Transition } from "@khayal/core";
 import { getTransitionStyle, getSpringProgress } from "../lib/animations";
 import { msToFrames } from "../lib/timing";
 

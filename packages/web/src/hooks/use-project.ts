@@ -1,9 +1,9 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
-import { VideoProjectSchema, type VideoProject } from "@my-video/core/schema";
+import { VideoProjectSchema, type VideoProject } from "@khayal/core/schema";
 
-const STORAGE_KEY = "my-video-project";
+const STORAGE_KEY = "khayal-project";
 
 export function useProject() {
   const [project, setProject] = useState<VideoProject | null>(null);

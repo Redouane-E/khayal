@@ -1,4 +1,4 @@
-import type { Scene } from "@my-video/core";
+import type { Scene } from "@khayal/core";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { SceneCard } from "./scene-card";
 

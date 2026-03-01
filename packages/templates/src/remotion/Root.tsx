@@ -1,7 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 import { z } from "zod";
-import { VideoProjectSchema } from "@my-video/core/schema";
+import { VideoProjectSchema } from "@khayal/core/schema";
 import { VideoComposition } from "./VideoComposition";
 import { getTotalDurationInFrames } from "./lib/timing";
 

@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
-vi.mock("@my-video/core", () => ({
+vi.mock("@khayal/core", () => ({
   generateVideoProject: vi.fn(),
 }));
 vi.mock("ora", () => ({

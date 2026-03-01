@@ -1,6 +1,8 @@
 {
-  "name": "@my-video/web",
+  "name": "@khayal/web",
   "version": "0.1.0",
+  "description": "Web application with real-time video preview and editing interface",
+  "license": "UNLICENSED",
   "private": true,
   "type": "module",
   "scripts": {
@@ -10,8 +12,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@my-video/core": "workspace:*",
-    "@my-video/templates": "workspace:*",
+    "@khayal/core": "workspace:*",
+    "@khayal/templates": "workspace:*",
     "@radix-ui/react-dialog": "^1.1",
     "@radix-ui/react-label": "^2.1",
     "@radix-ui/react-progress": "^1.1",

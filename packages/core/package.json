@@ -1,6 +1,14 @@
 {
-  "name": "@my-video/core",
+  "name": "@khayal/core",
   "version": "0.1.0",
+  "description": "Schema definitions and LLM integration for AI-powered video generation",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Redouane-E/khayal.git",
+    "directory": "packages/core"
+  },
+  "keywords": ["video", "ai", "llm", "zod", "schema", "remotion", "motion-graphics"],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

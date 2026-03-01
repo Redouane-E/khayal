@@ -15,7 +15,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "my-video — AI Video Generator",
+  title: "khayal — AI Video Generator",
   description: "Generate professional videos from text prompts using AI",
 };
 

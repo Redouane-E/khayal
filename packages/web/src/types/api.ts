@@ -1,4 +1,4 @@
-import type { VideoProject } from "@my-video/core";
+import type { VideoProject } from "@khayal/core";
 
 // POST /api/generate
 export interface GenerateRequest {

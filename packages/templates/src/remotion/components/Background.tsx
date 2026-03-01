@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Img } from "remotion";
-import type { Background as BackgroundType } from "@my-video/core";
+import type { Background as BackgroundType } from "@khayal/core";
 import { useTheme } from "../lib/theme";
 
 interface BackgroundProps {

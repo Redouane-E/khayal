@@ -1,4 +1,4 @@
-import type { Scene } from "@my-video/core";
+import type { Scene } from "@khayal/core";
 import { Badge } from "@/components/ui/badge";
 import { ScenePreview } from "@/components/scenes/scene-preview";
 import { cn } from "@/lib/utils";

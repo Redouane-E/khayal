@@ -1,6 +1,6 @@
 import React from "react";
 import { useCurrentFrame, useVideoConfig } from "remotion";
-import type { ElementAnimation } from "@my-video/core";
+import type { ElementAnimation } from "@khayal/core";
 import {
   getEntranceStyle,
   getExitStyle,

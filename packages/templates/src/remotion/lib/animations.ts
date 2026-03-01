@@ -1,5 +1,5 @@
 import { interpolate, spring } from "remotion";
-import type { ElementAnimation, Transition } from "@my-video/core";
+import type { ElementAnimation, Transition } from "@khayal/core";
 
 interface AnimationStyle {
   opacity: number;

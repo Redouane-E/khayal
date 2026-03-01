@@ -1,4 +1,4 @@
-import type { VideoProject } from "@my-video/core";
+import type { VideoProject } from "@khayal/core";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Download, Film } from "lucide-react";

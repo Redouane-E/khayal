@@ -1,14 +1,17 @@
-# my-video
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![CI](https://github.com/Redouane-E/khayal/actions/workflows/ci.yml/badge.svg)](https://github.com/Redouane-E/khayal/actions/workflows/ci.yml)
+
+# khayal
 
 AI-powered programmatic video engine. Turn a text prompt into a polished motion graphics video — no timeline editors, no diffusion blur, just clean code-driven visuals.
 
 ```
-npx my-video generate "explain how React hooks work" → MP4
+npx khayal generate "explain how React hooks work" → MP4
 ```
 
 ## What is this?
 
-my-video bridges **LLMs → structured JSON → Remotion → pixel-perfect video**. You describe what you want in plain English, AI handles the creative decisions (scene layout, pacing, transitions, color), and Remotion renders it frame-by-frame.
+khayal bridges **LLMs → structured JSON → Remotion → pixel-perfect video**. You describe what you want in plain English, AI handles the creative decisions (scene layout, pacing, transitions, color), and Remotion renders it frame-by-frame.
 
 This is **not** blurry AI-generated video. It's motion graphics where every frame is deterministic and every element is controllable.
 
@@ -38,8 +41,8 @@ This is **not** blurry AI-generated video. It's motion graphics where every fram
 ### Install & Build
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/my-video.git
-cd my-video
+git clone https://github.com/Redouane-E/khayal.git
+cd khayal
 bun install
 bun run build
 ```
@@ -57,7 +60,7 @@ bun packages/cli/src/index.ts generate "explain how React hooks work"
 bun packages/cli/src/index.ts generate "5 TypeScript tips" --json-only
 
 # Render an existing project.json to MP4
-bun packages/cli/src/index.ts render output/project.json -o my-video.mp4
+bun packages/cli/src/index.ts render output/project.json -o khayal.mp4
 ```
 
 ## CLI Reference
@@ -108,16 +111,19 @@ Each scene supports:
 ## Architecture
 
 ```
-my-video/
+khayal/
 ├── packages/
-│   ├── core/              # @my-video/core — schemas + LLM integration
+│   ├── core/              # @khayal/core — schemas + LLM integration
 │   │   ├── src/schema/    # Zod schemas (7 scene types, discriminated unions)
 │   │   └── src/llm/       # AI SDK v6, system prompt, few-shot examples
-│   ├── templates/         # @my-video/templates — Remotion components + renderer
+│   ├── templates/         # @khayal/templates — Remotion components + renderer
 │   │   ├── src/remotion/  # React components for each scene type
 │   │   └── src/render.ts  # bundle → compose → renderMedia pipeline
-│   └── cli/               # my-video CLI — Commander.js
-│       └── src/commands/  # generate + render commands
+│   ├── cli/               # khayal CLI — Commander.js
+│   │   └── src/commands/  # generate + render commands
+│   └── web/               # @khayal/web — Next.js web app (closed-source)
+│       └── src/app/       # Real-time preview, project editor, scene management
+├── examples/              # Curated project.json examples
 ├── turbo.json             # Turborepo task config
 └── package.json           # Bun workspaces
 ```
@@ -161,6 +167,20 @@ The AI generates a `VideoProject` JSON that strictly validates against Zod schem
 
 You can hand-edit the JSON and re-render — full control over the output.
 
+## Web App
+
+The web app provides a real-time preview and editing interface for video projects.
+
+```bash
+# Start the dev server
+bun run --filter @khayal/web dev
+# → http://localhost:3000
+```
+
+Features: scene list with drag-to-reorder, CSS-based real-time preview, JSON editor, theme switching, and project import/export.
+
+> **Note:** `packages/web/` is closed-source (UNLICENSED). It is included in the monorepo for development convenience but will move to a separate private repository.
+
 ## Tech Stack
 
 - **Bun** — runtime + package manager
@@ -181,7 +201,7 @@ You can hand-edit the JSON and re-render — full control over the output.
 - [x] CLI render command
 - [ ] Audio/voiceover integration
 - [ ] Tool calling (image search, color palettes, font suggestions)
-- [ ] Web app with real-time preview
+- [x] Web app with real-time preview
 - [ ] Cloud rendering API
 
 ## Development

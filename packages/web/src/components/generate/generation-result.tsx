@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import type { VideoProject } from "@my-video/core";
+import type { VideoProject } from "@khayal/core";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
@@ -18,7 +18,7 @@ export function GenerationResult({ project, onReset }: GenerationResultProps) {
   const totalDuration = project.scenes.reduce((s, sc) => s + sc.durationMs, 0);
 
   function openEditor() {
-    sessionStorage.setItem("my-video-project", JSON.stringify(project));
+    sessionStorage.setItem("khayal-project", JSON.stringify(project));
     router.push("/project");
   }
 

@@ -1,0 +1,284 @@
+{
+  "version": "1.0",
+  "title": "React vs Vue.js: Framework Comparison",
+  "description": "A comprehensive comparison of React and Vue.js covering syntax, ecosystem, performance, and learning curve",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "theme": {
+    "preset": "dark",
+    "primaryColor": "#61dafb",
+    "secondaryColor": "#4fc08d",
+    "fontFamily": "Inter"
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "durationMs": 4000,
+      "transition": {
+        "type": "fade",
+        "durationMs": 500
+      },
+      "animation": {
+        "entrance": "scale-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 150
+      },
+      "type": "title",
+      "title": "React vs Vue.js",
+      "subtitle": "Which frontend framework should you choose?"
+    },
+    {
+      "id": "overview",
+      "durationMs": 6000,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 100
+      },
+      "type": "text",
+      "heading": "The Battle of Frameworks",
+      "body": "React and Vue.js are two of the most popular frontend frameworks today. Both help you build dynamic user interfaces, but they take different approaches to solving the same problems."
+    },
+    {
+      "id": "syntax-comparison",
+      "durationMs": 7000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-left",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 200
+      },
+      "type": "comparison",
+      "left": {
+        "label": "React (JSX)",
+        "items": [
+          "JavaScript-centric approach",
+          "JSX mixes HTML with JavaScript",
+          "Functional components with hooks",
+          "More verbose but explicit"
+        ],
+        "color": "#61dafb"
+      },
+      "right": {
+        "label": "Vue.js (Templates)",
+        "items": [
+          "Template-based approach",
+          "Separates HTML, CSS, and JS",
+          "Options API or Composition API",
+          "More concise and readable"
+        ],
+        "color": "#4fc08d"
+      }
+    },
+    {
+      "id": "react-example",
+      "durationMs": 8000,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "fade-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 50
+      },
+      "type": "code",
+      "code": "// React Component\nimport { useState } from 'react';\n\nfunction TodoItem({ todo, onToggle }) {\n  return (\n    <div className={`todo ${todo.done ? 'completed' : ''}`}>\n      <input \n        type=\"checkbox\" \n        checked={todo.done}\n        onChange={() => onToggle(todo.id)}\n      />\n      <span>{todo.text}</span>\n    </div>\n  );\n}",
+      "language": "jsx",
+      "highlightLines": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "showLineNumbers": true
+    },
+    {
+      "id": "vue-example",
+      "durationMs": 8000,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "fade-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 50
+      },
+      "type": "code",
+      "code": "<!-- Vue Component -->\n<template>\n  <div :class=\"`todo ${todo.done ? 'completed' : ''}`\">\n    <input \n      type=\"checkbox\" \n      v-model=\"todo.done\"\n      @change=\"$emit('toggle', todo.id)\"\n    />\n    <span>{{ todo.text }}</span>\n  </div>\n</template>\n\n<script>\nexport default {\n  props: ['todo'],\n  emits: ['toggle']\n}\n</script>",
+      "language": "vue",
+      "highlightLines": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "showLineNumbers": true
+    },
+    {
+      "id": "ecosystem-comparison",
+      "durationMs": 7000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-right",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 150
+      },
+      "type": "comparison",
+      "left": {
+        "label": "React Ecosystem",
+        "items": [
+          "Massive community & job market",
+          "React Router for routing",
+          "Redux, Zustand for state",
+          "Next.js for full-stack apps",
+          "More third-party libraries"
+        ],
+        "color": "#61dafb"
+      },
+      "right": {
+        "label": "Vue.js Ecosystem",
+        "items": [
+          "Growing community",
+          "Vue Router built-in",
+          "Pinia for state management",
+          "Nuxt.js for full-stack apps",
+          "Official tools & guidelines"
+        ],
+        "color": "#4fc08d"
+      }
+    },
+    {
+      "id": "learning-curve",
+      "durationMs": 6000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 200
+      },
+      "type": "list",
+      "heading": "Learning Curve & Developer Experience",
+      "items": [
+        {
+          "icon": "📈",
+          "text": "React: Steeper learning curve, more JavaScript knowledge required"
+        },
+        {
+          "icon": "📉",
+          "text": "Vue: Gentler learning curve, easier for beginners"
+        },
+        {
+          "icon": "🔧",
+          "text": "React: More flexibility, but more decisions to make"
+        },
+        {
+          "icon": "🎯",
+          "text": "Vue: More opinionated, clearer conventions"
+        },
+        {
+          "icon": "📚",
+          "text": "Both have excellent documentation and tooling"
+        }
+      ],
+      "ordered": false
+    },
+    {
+      "id": "when-to-use",
+      "durationMs": 6000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 200
+      },
+      "type": "comparison",
+      "left": {
+        "label": "Choose React When",
+        "items": [
+          "Building complex applications",
+          "Need maximum flexibility",
+          "Large team with JS expertise",
+          "Job market priority"
+        ],
+        "color": "#61dafb"
+      },
+      "right": {
+        "label": "Choose Vue When",
+        "items": [
+          "Rapid prototyping needed",
+          "Team prefers simplicity",
+          "Migrating from jQuery",
+          "Want official guidance"
+        ],
+        "color": "#4fc08d"
+      }
+    },
+    {
+      "id": "conclusion",
+      "durationMs": 5000,
+      "transition": {
+        "type": "fade",
+        "durationMs": 500
+      },
+      "animation": {
+        "entrance": "scale-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 100
+      },
+      "type": "quote",
+      "quote": "Both React and Vue.js are excellent choices. Your decision should depend on your team's expertise, project requirements, and personal preference.",
+      "attribution": "The truth about framework wars"
+    },
+    {
+      "id": "outro",
+      "durationMs": 3000,
+      "transition": {
+        "type": "fade",
+        "durationMs": 500
+      },
+      "animation": {
+        "entrance": "scale-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 150
+      },
+      "type": "title",
+      "title": "Start Building Today",
+      "subtitle": "Try both and see what fits your style"
+    }
+  ]
+}

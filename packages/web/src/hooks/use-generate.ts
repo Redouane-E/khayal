@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useCallback } from "react";
-import type { VideoProject } from "@my-video/core";
+import type { VideoProject } from "@khayal/core";
 import type { GenerateRequest, GenerateResponse, ErrorResponse } from "@/types/api";
 
 export type GeneratePhase = "idle" | "generating" | "complete" | "error";

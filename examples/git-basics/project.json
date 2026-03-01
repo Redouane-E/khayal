@@ -1,0 +1,243 @@
+{
+  "version": "1.0",
+  "title": "Git Branching Explained",
+  "description": "A visual guide to understanding git branching concepts, workflow, and best practices",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "theme": {
+    "preset": "dark",
+    "primaryColor": "#f05032",
+    "fontFamily": "Inter"
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "durationMs": 4000,
+      "transition": {
+        "type": "fade",
+        "durationMs": 500
+      },
+      "animation": {
+        "entrance": "scale-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 150
+      },
+      "type": "title",
+      "title": "Git Branching Explained",
+      "subtitle": "Master the art of parallel development"
+    },
+    {
+      "id": "what-is-branching",
+      "durationMs": 6000,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 100
+      },
+      "type": "text",
+      "heading": "What is Branching?",
+      "body": "Branching allows you to diverge from the main line of development and work on features or fixes in isolation. Each branch represents an independent line of development."
+    },
+    {
+      "id": "basic-commands",
+      "durationMs": 7000,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "fade-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 50
+      },
+      "type": "code",
+      "code": "# Create a new branch\ngit branch feature-login\n\n# Switch to the branch\ngit checkout feature-login\n\n# Or do both in one command\ngit checkout -b feature-login\n\n# List all branches\ngit branch",
+      "language": "bash",
+      "highlightLines": [
+        2,
+        5,
+        8
+      ],
+      "showLineNumbers": true
+    },
+    {
+      "id": "branching-workflow",
+      "durationMs": 6000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 200
+      },
+      "type": "list",
+      "heading": "Common Branching Workflow",
+      "items": [
+        {
+          "icon": "🌟",
+          "text": "Create a branch for each feature or bug fix"
+        },
+        {
+          "icon": "💻",
+          "text": "Make commits on your feature branch"
+        },
+        {
+          "icon": "🔄",
+          "text": "Push branch to remote repository"
+        },
+        {
+          "icon": "🔀",
+          "text": "Create pull request when ready"
+        },
+        {
+          "icon": "✅",
+          "text": "Merge back to main after review"
+        }
+      ],
+      "ordered": false
+    },
+    {
+      "id": "merging-example",
+      "durationMs": 8000,
+      "transition": {
+        "type": "slide-left",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "fade-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 50
+      },
+      "type": "code",
+      "code": "# Switch back to main branch\ngit checkout main\n\n# Make sure main is up to date\ngit pull origin main\n\n# Merge your feature branch\ngit merge feature-login\n\n# Push the merged changes\ngit push origin main\n\n# Delete the feature branch\ngit branch -d feature-login",
+      "language": "bash",
+      "highlightLines": [
+        7,
+        12
+      ],
+      "showLineNumbers": true
+    },
+    {
+      "id": "branching-strategies",
+      "durationMs": 7000,
+      "transition": {
+        "type": "wipe",
+        "durationMs": 600
+      },
+      "animation": {
+        "entrance": "slide-left",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 150
+      },
+      "type": "comparison",
+      "left": {
+        "label": "Feature Branching",
+        "items": [
+          "One branch per feature",
+          "Short-lived branches",
+          "Easy to understand",
+          "Good for small teams"
+        ],
+        "color": "#22c55e"
+      },
+      "right": {
+        "label": "Git Flow",
+        "items": [
+          "Multiple branch types",
+          "Release branches",
+          "More complex workflow",
+          "Good for larger projects"
+        ],
+        "color": "#3b82f6"
+      }
+    },
+    {
+      "id": "best-practices",
+      "durationMs": 6000,
+      "transition": {
+        "type": "slide-up",
+        "durationMs": 400
+      },
+      "animation": {
+        "entrance": "slide-up",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 200
+      },
+      "type": "list",
+      "heading": "Best Practices",
+      "items": [
+        {
+          "icon": "📝",
+          "text": "Use descriptive branch names (feature/user-auth)"
+        },
+        {
+          "icon": "🔄",
+          "text": "Keep branches small and focused"
+        },
+        {
+          "icon": "🧹",
+          "text": "Delete merged branches regularly"
+        },
+        {
+          "icon": "📊",
+          "text": "Use pull requests for code review"
+        },
+        {
+          "icon": "⚡",
+          "text": "Merge or rebase frequently to avoid conflicts"
+        }
+      ],
+      "ordered": false
+    },
+    {
+      "id": "quote",
+      "durationMs": 5000,
+      "transition": {
+        "type": "fade",
+        "durationMs": 500
+      },
+      "animation": {
+        "entrance": "scale-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 100
+      },
+      "type": "quote",
+      "quote": "Branching is cheap and easy in Git. Don't be afraid to experiment and try new approaches.",
+      "attribution": "Git Best Practices"
+    },
+    {
+      "id": "outro",
+      "durationMs": 3000,
+      "transition": {
+        "type": "fade",
+        "durationMs": 500
+      },
+      "animation": {
+        "entrance": "scale-in",
+        "exit": "fade-out",
+        "easing": "ease-out",
+        "staggerMs": 150
+      },
+      "type": "title",
+      "title": "Start Branching Today",
+      "subtitle": "Your future self will thank you"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import type { ModelId } from "@my-video/core";
+import type { ModelId } from "@khayal/core";
 
 export function resolveApiKey(modelId: ModelId): string {
   if (modelId.startsWith("gpt")) {

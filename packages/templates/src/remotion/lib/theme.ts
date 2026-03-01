@@ -1,4 +1,4 @@
-import type { Theme } from "@my-video/core";
+import type { Theme } from "@khayal/core";
 import React from "react";
 
 export interface ResolvedTheme {

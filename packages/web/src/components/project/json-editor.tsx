@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { VideoProjectSchema, type VideoProject } from "@my-video/core/schema";
+import { VideoProjectSchema, type VideoProject } from "@khayal/core/schema";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";

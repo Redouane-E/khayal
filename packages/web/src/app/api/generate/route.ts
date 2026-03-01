@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { generateVideoProject, type ModelId } from "@my-video/core";
+import { generateVideoProject, type ModelId } from "@khayal/core";
 import type { GenerateRequest, GenerateResponse, ErrorResponse } from "@/types/api";
 
 export async function POST(request: Request) {

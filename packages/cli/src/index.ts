@@ -7,7 +7,7 @@ import { renderCommand } from "./commands/render.js";
 config();
 
 const program = new Command()
-  .name("my-video")
+  .name("khayal")
   .description("AI-powered programmatic video generation")
   .version("0.1.0");
 

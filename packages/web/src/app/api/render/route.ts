@@ -24,7 +24,7 @@ export async function POST(request: Request) {
         await mkdir(outputDir, { recursive: true });
         const outputPath = join(outputDir, `${job.id}.mp4`);
 
-        const { renderVideoProject } = await import("@my-video/templates");
+        const { renderVideoProject } = await import("@khayal/templates");
 
         let bundled = false;
 

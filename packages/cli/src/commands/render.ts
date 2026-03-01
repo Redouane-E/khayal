@@ -3,7 +3,7 @@ import ora from "ora";
 import chalk from "chalk";
 import { readFile } from "node:fs/promises";
 import { join, resolve, dirname } from "node:path";
-import { VideoProjectSchema } from "@my-video/core";
+import { VideoProjectSchema } from "@khayal/core";
 
 export const renderCommand = new Command("render")
   .description("Render a project.json file to MP4 video")
@@ -37,7 +37,7 @@ export const renderCommand = new Command("render")
     const renderSpinner = ora("Bundling Remotion project...").start();
 
     try {
-      const { renderVideoProject } = await import("@my-video/templates");
+      const { renderVideoProject } = await import("@khayal/templates");
 
       let bundled = false;
 

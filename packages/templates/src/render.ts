@@ -6,7 +6,7 @@ import {
   ensureBrowser,
 } from "@remotion/renderer";
 import type { RenderMediaOnProgress } from "@remotion/renderer";
-import type { VideoProject } from "@my-video/core";
+import type { VideoProject } from "@khayal/core";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 

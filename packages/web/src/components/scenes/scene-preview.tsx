@@ -1,4 +1,4 @@
-import type { Scene } from "@my-video/core";
+import type { Scene } from "@khayal/core";
 import { TitleScenePreview } from "./title-scene-preview";
 import { TextScenePreview } from "./text-scene-preview";
 import { CodeScenePreview } from "./code-scene-preview";

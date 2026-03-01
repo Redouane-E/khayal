@@ -22,9 +22,9 @@ try {
 }
 
 const nextConfig: NextConfig = {
-  transpilePackages: ["@my-video/core"],
+  transpilePackages: ["@khayal/core"],
   serverExternalPackages: [
-    "@my-video/templates",
+    "@khayal/templates",
     "remotion",
     "@remotion/bundler",
     "@remotion/renderer",
@@ -41,7 +41,7 @@ const nextConfig: NextConfig = {
       // Force all remotion and rspack packages to be external on the server
       // to prevent webpack from trying to bundle native .node modules
       const remotionExternal = (
-        /^(@remotion\/|remotion|@rspack\/|@my-video\/templates)/
+        /^(@remotion\/|remotion|@rspack\/|@khayal\/templates)/
       );
       if (Array.isArray(config.externals)) {
         config.externals.push(({ request }: { request?: string }, callback: (err?: null, result?: string) => void) => {

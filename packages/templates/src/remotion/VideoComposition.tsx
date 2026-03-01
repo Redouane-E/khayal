@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Sequence, useVideoConfig } from "remotion";
-import type { VideoProject, Scene } from "@my-video/core";
+import type { VideoProject, Scene } from "@khayal/core";
 import { ThemeContext, resolveTheme } from "./lib/theme";
 import { msToFrames } from "./lib/timing";
 import { TitleScene } from "./components/scenes/TitleScene";
