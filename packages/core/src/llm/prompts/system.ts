@@ -6,8 +6,19 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
 function loadExample(name: string): string {
-  const path = join(__dirname, "examples", `${name}.json`);
-  return readFileSync(path, "utf-8");
+  // Resolve to src/ examples regardless of whether we're running from dist/ or src/
+  const srcExamples = join(__dirname, "..", "..", "..", "src", "llm", "prompts", "examples");
+  const localExamples = join(__dirname, "examples");
+
+  // Try local first (running from source), then src/ (running from dist/)
+  for (const dir of [localExamples, srcExamples]) {
+    try {
+      return readFileSync(join(dir, `${name}.json`), "utf-8");
+    } catch {
+      continue;
+    }
+  }
+  throw new Error(`Could not find example: ${name}.json`);
 }
 
 export function buildSystemPrompt(): string {

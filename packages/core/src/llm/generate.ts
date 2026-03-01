@@ -43,9 +43,13 @@ export async function generateVideoProject(
     };
   } catch (error) {
     if (NoObjectGeneratedError.isInstance(error)) {
+      const cause = (error as any).cause;
+      const details = cause ? `\nValidation: ${JSON.stringify(cause, null, 2)}` : "";
+      const text = (error as any).text;
+      const textPreview = text ? `\nModel output (first 500 chars): ${text.slice(0, 500)}` : "";
       throw new Error(
         `Failed to generate video project: the model could not produce valid JSON matching the schema. ` +
-          `Cause: ${error.message}`
+          `Cause: ${error.message}${details}${textPreview}`
       );
     }
     throw error;
