@@ -13,15 +13,14 @@ Curated `project.json` examples demonstrating different video styles and use cas
 ## Rendering an Example
 
 ```bash
-# From the repo root — build first if you haven't
+# From the repo root — build and link first if you haven't
 bun install
 bun run build
+bun link
 
 # Render to MP4
-bun packages/cli/src/index.ts render examples/react-hooks/project.json -o output/react-hooks.mp4
-
-# Or generate JSON only (to inspect/edit before rendering)
-bun packages/cli/src/index.ts render examples/git-basics/project.json -o output/git-basics.mp4
+khayal render examples/react-hooks/project.json -o output/react-hooks.mp4
+khayal render examples/git-basics/project.json -o output/git-basics.mp4
 ```
 
 ## Editing

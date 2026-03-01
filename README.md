@@ -45,6 +45,7 @@ git clone https://github.com/Redouane-E/khayal.git
 cd khayal
 bun install
 bun run build
+bun link   # makes the 'khayal' command available globally
 ```
 
 ### Generate a video
@@ -54,13 +55,13 @@ bun run build
 export ANTHROPIC_API_KEY=sk-ant-...
 
 # Generate JSON + render to MP4
-bun packages/cli/src/index.ts generate "explain how React hooks work"
+khayal generate "explain how React hooks work"
 
 # Generate JSON only (no rendering)
-bun packages/cli/src/index.ts generate "5 TypeScript tips" --json-only
+khayal generate "5 TypeScript tips" --json-only
 
 # Render an existing project.json to MP4
-bun packages/cli/src/index.ts render output/project.json -o khayal.mp4
+khayal render output/project.json -o my-video.mp4
 ```
 
 ## CLI Reference
