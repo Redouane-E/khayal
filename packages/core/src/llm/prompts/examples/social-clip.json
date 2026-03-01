@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "title": "5 TypeScript Tips You Need to Know",
+  "description": "Quick social media clip with five practical TypeScript tips",
+  "format": { "width": 1080, "height": 1920, "fps": 30 },
+  "theme": {
+    "preset": "dark",
+    "primaryColor": "#3178c6",
+    "fontFamily": "Inter"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "title",
+      "title": "5 TypeScript Tips",
+      "subtitle": "You Need to Know",
+      "durationMs": 3000,
+      "transition": { "type": "fade", "durationMs": 300 },
+      "animation": { "entrance": "scale-in", "exit": "fade-out", "easing": "ease-out", "staggerMs": 100 }
+    },
+    {
+      "id": "tip-1",
+      "type": "code",
+      "code": "// Tip 1: Use 'satisfies' for type-safe defaults\nconst config = {\n  port: 3000,\n  host: 'localhost',\n} satisfies ServerConfig;",
+      "language": "typescript",
+      "showLineNumbers": false,
+      "durationMs": 5000,
+      "transition": { "type": "slide-up", "durationMs": 300 },
+      "notes": "Quick pacing for social media"
+    },
+    {
+      "id": "tip-2",
+      "type": "code",
+      "code": "// Tip 2: Const assertions for literal types\nconst ROLES = ['admin', 'user', 'guest'] as const;\ntype Role = (typeof ROLES)[number];\n// Role = 'admin' | 'user' | 'guest'",
+      "language": "typescript",
+      "showLineNumbers": false,
+      "durationMs": 5000,
+      "transition": { "type": "slide-up", "durationMs": 300 }
+    },
+    {
+      "id": "tip-3",
+      "type": "code",
+      "code": "// Tip 3: Discriminated unions > type casting\ntype Result<T> =\n  | { ok: true; data: T }\n  | { ok: false; error: Error };\n\nfunction handle(r: Result<User>) {\n  if (r.ok) r.data; // TS knows it's User\n}",
+      "language": "typescript",
+      "showLineNumbers": false,
+      "durationMs": 5000,
+      "transition": { "type": "slide-up", "durationMs": 300 }
+    },
+    {
+      "id": "outro",
+      "type": "title",
+      "title": "Follow for More Tips",
+      "subtitle": "Like & Share",
+      "durationMs": 3000,
+      "transition": { "type": "fade", "durationMs": 400 },
+      "animation": { "entrance": "scale-in", "exit": "fade-out", "easing": "ease-out", "staggerMs": 100 }
+    }
+  ]
+}

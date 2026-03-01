@@ -1,0 +1,26 @@
+{
+  "name": "my-video",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "my-video": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@my-video/core": "workspace:*",
+    "@my-video/templates": "workspace:*",
+    "commander": "^13",
+    "ora": "^8",
+    "chalk": "^5",
+    "dotenv": "^16"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "vitest": "^3.0"
+  }
+}

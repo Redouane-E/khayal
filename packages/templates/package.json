@@ -1,0 +1,37 @@
+{
+  "name": "@my-video/templates",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio src/remotion/entry.tsx"
+  },
+  "dependencies": {
+    "@my-video/core": "workspace:*",
+    "remotion": "^4.0",
+    "@remotion/cli": "^4.0",
+    "@remotion/renderer": "^4.0",
+    "@remotion/bundler": "^4.0",
+    "@remotion/animation-utils": "^4.0",
+    "@remotion/layout-utils": "^4.0",
+    "react": "^19",
+    "react-dom": "^19",
+    "zod": "^3.24"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "vitest": "^3.0"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "version": "1.0",
+  "title": "Build a REST API with Node.js",
+  "description": "Step-by-step tutorial for building a REST API using Express and Node.js",
+  "format": { "width": 1920, "height": 1080, "fps": 30 },
+  "theme": {
+    "preset": "dark",
+    "primaryColor": "#68a063",
+    "fontFamily": "Inter"
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "type": "title",
+      "title": "Build a REST API",
+      "subtitle": "With Node.js and Express",
+      "durationMs": 4000,
+      "transition": { "type": "fade", "durationMs": 500 }
+    },
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "What We'll Build",
+      "body": "A complete CRUD API for managing a book collection. We'll cover routing, middleware, error handling, and JSON responses.",
+      "durationMs": 5000,
+      "transition": { "type": "slide-left", "durationMs": 400 }
+    },
+    {
+      "id": "setup",
+      "type": "code",
+      "code": "mkdir book-api && cd book-api\nnpm init -y\nnpm install express",
+      "language": "bash",
+      "showLineNumbers": false,
+      "durationMs": 4000,
+      "transition": { "type": "slide-left", "durationMs": 400 }
+    },
+    {
+      "id": "server-setup",
+      "type": "code",
+      "code": "import express from 'express';\n\nconst app = express();\napp.use(express.json());\n\nconst PORT = 3000;\n\napp.listen(PORT, () => {\n  console.log(`Server running on port ${PORT}`);\n});",
+      "language": "javascript",
+      "highlightLines": [3, 4],
+      "showLineNumbers": true,
+      "durationMs": 6000,
+      "transition": { "type": "slide-left", "durationMs": 400 }
+    },
+    {
+      "id": "get-route",
+      "type": "code",
+      "code": "let books = [\n  { id: 1, title: '1984', author: 'Orwell' },\n  { id: 2, title: 'Dune', author: 'Herbert' },\n];\n\napp.get('/api/books', (req, res) => {\n  res.json(books);\n});\n\napp.get('/api/books/:id', (req, res) => {\n  const book = books.find(b => b.id === +req.params.id);\n  if (!book) return res.status(404).json({ error: 'Not found' });\n  res.json(book);\n});",
+      "language": "javascript",
+      "highlightLines": [6, 7, 8, 10, 11, 12, 13],
+      "showLineNumbers": true,
+      "durationMs": 8000,
+      "transition": { "type": "slide-left", "durationMs": 400 }
+    },
+    {
+      "id": "post-route",
+      "type": "code",
+      "code": "app.post('/api/books', (req, res) => {\n  const { title, author } = req.body;\n  const book = {\n    id: books.length + 1,\n    title,\n    author,\n  };\n  books.push(book);\n  res.status(201).json(book);\n});",
+      "language": "javascript",
+      "showLineNumbers": true,
+      "durationMs": 6000,
+      "transition": { "type": "slide-left", "durationMs": 400 }
+    },
+    {
+      "id": "endpoints-summary",
+      "type": "list",
+      "heading": "API Endpoints",
+      "items": [
+        { "icon": "📖", "text": "GET /api/books — List all books" },
+        { "icon": "🔍", "text": "GET /api/books/:id — Get one book" },
+        { "icon": "➕", "text": "POST /api/books — Add a book" },
+        { "icon": "✏️", "text": "PUT /api/books/:id — Update a book" },
+        { "icon": "🗑️", "text": "DELETE /api/books/:id — Remove a book" }
+      ],
+      "ordered": false,
+      "durationMs": 5000,
+      "transition": { "type": "slide-up", "durationMs": 400 }
+    },
+    {
+      "id": "outro",
+      "type": "title",
+      "title": "Your API is Ready!",
+      "subtitle": "Next: add a database and authentication",
+      "durationMs": 3000,
+      "transition": { "type": "fade", "durationMs": 500 }
+    }
+  ]
+}

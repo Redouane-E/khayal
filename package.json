@@ -1,0 +1,16 @@
+{
+  "name": "my-video",
+  "private": true,
+  "packageManager": "bun@1.3.3",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.4",
+    "typescript": "^5.7"
+  }
+}
