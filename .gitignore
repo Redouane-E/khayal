@@ -9,6 +9,8 @@ dist/
 
 # Output
 output/
+.next/
+.render-output/
 
 # OS
 .DS_Store
